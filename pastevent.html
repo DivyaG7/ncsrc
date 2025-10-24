@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link of CSS files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <title>Past Events - National Cyber Security Research Council</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            margin: -5px;
+            /* Negative margin to counteract the padding added by the columns */
+        }
+
+        .gallery .col-md-4 {
+            padding: 0;
+            /* Remove padding to eliminate gaps between images */
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Custom CSS to reduce the horizontal gap */
+        .custom-gallery .row {
+            margin: 0 -5px;
+            /* Adjusted the margin */
+        }
+
+        .custom-gallery .col {
+            padding: 0 5px;
+            /* Adjusted the padding */
+        }
+
+        @media screen and (min-width: 500px) and (max-width: 1399px) {
+            #container {
+                height: 100px;
+            }
+
+            .navbar-brand .logo-light {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+ <!--Preloader starts-->
+    <div class="loader js-preloader">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <!--Preloader ends-->
+
+    <!-- Theme Switcher Start -->
+    <div class="switch-theme-mode" style="display: none">
+        <label id="switch" class="switch">
+            <input type="checkbox" onchange="toggleTheme()" id="slider">
+            <span class="slider round"></span>
+        </label>
+    </div>
+    <!-- Theme Switcher End -->
+    
+<!--<div id="posterModal" class="diwalimodal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">-->
+<!--    <div class="diwalimodal-content">-->
+<!--        <span class="close-btn" aria-label="Close">&times;</span>-->
+        
+<!--        <h3 id="modalTitle" class="modal-title">TN Hackathon Winners</h3>-->
+        
+<!--        <ul class="winners-list">-->
+<!--            <li><strong>NOVA</strong> - KCT, Coimbatore</li>-->
+<!--            <li><strong>Varaha Warriors</strong> - VIT, Chennai</li>-->
+<!--            <li><strong>Akilsriram</strong> - SRIHER, Chennai</li>-->
+<!--            <li><strong>Fusion Force</strong> - KIT, Coimbatore</li>-->
+<!--        </ul>-->
+
+<!--    </div>-->
+<!--</div>-->
+
+    <div class="page-wrapper">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light p-0 sticky-top" >
+            <div class="navbar-top" style="padding: .3rem 2rem;">
+                <a class="navbar-brand" href="index.html">
+                    <img class="logo-light" src="assets/img/logo/national_cyber_security_research_council.png"
+                        alt="logo">
+                </a>
+                <div class="social-media">
+                    <a target="_blank"
+                        href="https://www.facebook.com/people/Ncsrc-India/pfbid0YpLE5ne42UZHMwZF1dEHFYQeRnRa1WxGJe2eevVuKsbNsMJvtrFU9zoAV7hhodUnl/?mibextid=ZbWKwL"><i
+                            class="fab fa-facebook"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/ncsrc_delhi/?igshid=NzZhOTFlYzFmZQ%3D%3D"><i
+                            class="fab fa-instagram"></i></a>
+                    <a target="_blank" href="https://twitter.com/ncsrc_delhi"><img src="./assets/img/home/x-twitter.webp" class="img-fluid twitter" style="width: 2rem; margin-top: -5px; margin-left: -5px;" /></a>
+                    <a target="_blank"
+                        href="https://www.linkedin.com/company/national-cyber-security-research-council/"><i
+                            class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="navbar-bottom">
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto p-2"
+                        style="display: flex; justify-content: space-between; gap: 20px;">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                About us
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item">
+                                    <a href="organization_profile.html" class="nav-link active">Organization Profile</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="vision_and_mission.html" class="nav-link active">Vision & Mission</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="organization_chart.html" class="nav-link active">Organization Chart</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="verticals.html" class="nav-link active">Verticals</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Membership
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle active" id="typeOfMembersDropdown"
+                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        Type of Members
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="typeOfMembersDropdown" id="dropdown">
+                                        <li class="nav-item">
+                                            <a href="corporate-membership.html" class="nav-link active">Corporate
+                                                Membership</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="institutional-membership.html"
+                                                class="nav-link active">Institutional
+                                                Membership</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="individual-membership.html" class="nav-link active">Individual
+                                                Membership</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="student-membership.html" class="nav-link active">Student
+                                                Membership</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="how_to_become_a_member.html" class="nav-link active">
+                                        How to become a Member
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="contact_membership_desk.html" class="nav-link active">
+                                        Contact Membership Desk
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Programmes
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item">
+                                    <a href="./pastevent.html" class="nav-link active">
+                                        Past Events
+                                        <i class="ri-add-line"></i>
+                                    </a>
+
+                                </li>
+                                <li class="nav-item dropdown" aria-labelledby="navbarDropdown">
+                                    <a href="#" class="nav-link dropdown-toggle active" id="typeOfMembersDropdown"
+                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        Upcoming Events
+                                    </a>
+                                    <ul class="dropdown-menu" id="dropdown">
+                                        <li class="nav-item">
+                                            <a href="https://hackathonx.in/" class="nav-link active">
+                                                HackathonX
+                                            </a>
+                                        </li>
+                                        
+                                        <li class="nav-item">
+                                            <a href="/hackathon/index.html" class="nav-link active">
+                                                Tamil Nadu - Hackathon
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+
+
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown"  aria-haspopup="true" aria-expanded="false">
+                                Key Initiatives
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item">
+                                    <a href="ncsrc_adsa/index.html" class="nav-link active">NCSRC-ADSA6.0</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="royal-cyber-force/index.html" class="nav-link active">Royal Cyber Force</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="cyber-freedom.html" class="nav-link active">Cyber Freedom 2025</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="/resource.html" class="nav-link">
+                                Resource Centre
+                            </a>
+                        </li>
+
+                        <!--<li class="nav-item">-->
+                        <!--    <a href="/guest.html" class="nav-link">-->
+                        <!--        Guest-->
+                        <!--    </a>-->
+                        <!--</li>-->
+                        
+                        <li class="nav-item">
+                            <a href="https://hackathonx.in/" class="nav-link">
+                                    HackathonX
+                            </a>
+                        </li>
+                        
+
+                        <!--<li class="nav-item">-->
+                        <!--    <a href="/speaker.html" class="nav-link">-->
+                        <!--        Speaker-->
+                        <!--    </a>-->
+                        <!--</li>-->
+                        
+                        <li class="nav-item">
+                            <a href="royal-cyber-force/index.html" class="nav-link">Royal Cyber Force</a>
+                        </li>
+                        
+                         <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown"  aria-haspopup="true" aria-expanded="false">
+                                Conference
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item">
+                                    <a href="mumbai_event/index.html" class="nav-link active">Conference - Mumbai</a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <!--<li class="nav-item" id="conference_btn">-->
+                        <!--    <a href="/conference/index.html" class="nav-link">-->
+                        <!--        Conference-->
+                        <!--    </a>-->
+                        <!--</li>-->
+                    </ul>
+                </div>
+                <button class="navbar-toggler custom-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"
+                    style='height: 50px;'>
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Wrapper Start -->
+        <div class="content-wrapper">
+
+            <!-- Gallery -->
+            <div class="row pt-3 custom-gallery">
+                <div class="col-lg-3 col-md-6 mb-2 mb-lg-0">
+                    <img src="assets/img/hackathonx/kochi-2.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-1.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-4.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-3.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-5.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/coimbatore-hackathon1.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-1.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-2.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-3.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference5.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference4.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference6.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference7.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/open_university_event1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/1.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+                    <img src="assets/img/2.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+
+                    <img src="assets/img/event_1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/event_2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/ban-8.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+
+                    <img src="assets/img/summit-conference-workshops/1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/summit-conference-workshops/7.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/12.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/18.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/24.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/25.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/imag-3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-14.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-7.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-8.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-7.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/pastevent1.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="Wintry Mountain Landscape" />
+
+
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-2 mb-lg-0">
+                    <img src="assets/img/hackathonx/kochi-11.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-22.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-44.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-33.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-55.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-4.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-5.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-6.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference8.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon-conference.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference2.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference9.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference10.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/open_university_event2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/3.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+
+                    <img src="assets/img/event-3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/event_4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/ban-1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/ban-12.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Mountains in the Clouds" />
+                    <img src="assets/img/summit-conference-workshops/4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/summit-conference-workshops/8.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/14.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/17.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/20.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/26.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/27.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/img-5.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-13.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-10.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-11.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/AI-3.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-5.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/pastevent2.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/ban-7.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-2 mb-lg-0">
+                    <img src="assets/img/hackathonx/kochi-6.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-12.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-8.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-9.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-18.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT5.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT7.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/coimbatore-hackathon2.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU5.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-7.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-8.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-9.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-13.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference3.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference11.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference12.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference13.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/open_university_event3.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/5.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+                    <img src="assets/img/6.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+                    <img src="assets/img/event_5.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/ban-10.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/summit-conference-workshops/5.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Waves at Sea" />
+                    <img src="assets/img/summit-conference-workshops/6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Yosemite National Park" />
+                    <img src="assets/img/summit-conference-workshops/10.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/16.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/22.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/23.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/imag-1.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/img-7.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-16.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-5.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-1.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-2.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-5.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/thanjavur-6.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/AI-5.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-7.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-8.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/pastevent3.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/ban-13.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <img src="assets/img/hackathonx/kochi-13.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-14.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-16.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-17.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/kochi-15.JPG" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT8.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT9.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/VIT10.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/coimbatore-hackathon3.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/BU7.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-10.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-11.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-12.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/HackathonX-IIT-14.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference1.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference14.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference15.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/hackathonx/hackathon_conference16.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="hackathon_conference" />
+                    <img src="assets/img/open_university_event4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/7.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+                    <img src="assets/img/4.JPG" class="w-100 shadow-1-strong rounded mb-4" alt="Boat on Calm Water" />
+                    <img src="assets/img/event_6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/ban-6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/9.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/11.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/13.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/15.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/19.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/21.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/img-4.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/img-6.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/Digital-security/imag-2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-15.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-12.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/FDP/FDP-6.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/AI-2.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/AI-4.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/AI-6.jpg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-10.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-11.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/pondy-9.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/summit-conference-workshops/pastevent4.jpeg"
+                        class="w-100 shadow-1-strong rounded mb-4" alt="Wintry Mountain Landscape" />
+                    <img src="assets/img/ban-11.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Boat on Calm Water" />
+                    <img src="assets/img/ban-2.jpeg" class="w-100 shadow-1-strong rounded mb-4"
+                        alt="Wintry Mountain Landscape" />
+                </div>
+
+            </div>
+            <!-- Gallery -->
+        </div>
+        <!-- Content Wrapper End  -->
+
+
+
+        <!-- Footer Section Start -->
+        <footer class="footer-wrap bg-f pt-100">
+            <div class="m-5">
+                <div class="row pb-75">
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 pe-xl-5">
+                        <div class="footer-widget">
+                            <a href="index.html" class="footer-logo">
+                                <img src="assets/img/cyberfooter.png" class="" alt="Image">
+                            </a>
+                            <p class="comp-desc">
+                                National Cyber Security Research Council to safeguard the Nation from the current
+                                threats in the Cyberspace towards National Security.
+                            </p>
+                            <ul class="social-profile list-style style1">
+                                <li>
+                                    <a target="_blank"
+                                        href="https://www.facebook.com/people/Ncsrc-India/pfbid0YpLE5ne42UZHMwZF1dEHFYQeRnRa1WxGJe2eevVuKsbNsMJvtrFU9zoAV7hhodUnl/?mibextid=ZbWKwL">
+                                        <i class="fab fa-facebook"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://twitter.com/ncsrc_delhi">
+                                        <!--<i class="fab fa-twitter"></i>-->
+                                        <img src="./assets/img/home/x-twitter.webp" class="img-fluid"
+                                            style="width: 20px;" />
+                                    </a>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        href="https://www.instagram.com/ncsrc_delhi/?igshid=NzZhOTFlYzFmZQ%3D%3D">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        href="https://www.linkedin.com/company/national-cyber-security-research-council/">
+                                        <i class="fab fa-linkedin"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-2 col-md-6 col-sm-6">
+                        <div class="footer-widget">
+                            <h3 class="footer-widget-title">Our Location</h3>
+                            <p class="comp-desc">
+                                C585, Defence Colony<br>
+                                New Delhi - 110024.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 ps-xl-4 ps-lg-5">
+                        <div class="footer-widget">
+                            <h3 class="footer-widget-title">Email Us</h3>
+                            <p class="comp-desc">
+                                support@ncsrc.in
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <p class="copyright-text">
+                    <span>National Cyber Security Research Council</span>
+                    <span id="currentYear"></span>
+                    All Rights Reserved.
+                </p>
+            </div>
+        </footer>
+        <!-- Footer Section End -->
+
+
+
+
+    </div>
+    <!-- Page Wrapper End -->
+
+    <!-- Back-to-top button Start -->
+    <a href="#" id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+    <!-- Back-to-top button End -->
+
+    <!-- Link of JS files -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.3.0/ekko-lightbox.min.js"></script>
+    <script>
+        $(document).on('click', '[data-toggle="lightbox"]', function (event) {
+            event.preventDefault();
+            $(this).ekkoLightbox();
+        });
+    </script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/form-validator.min.js"></script>
+    <script src="assets/js/contact-form-script.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/jquery.countdown.min.js"></script>
+    <script src="assets/js/jquery-ui-min.js"></script>
+    <script src="assets/js/fancybox.js"></script>
+    <script src="assets/js/mixitup.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/tweenmax.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+
+</body>
+
+</html>

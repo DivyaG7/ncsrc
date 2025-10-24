@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Link of CSS files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <title>Types of Membership - National Cyber Security Research Council</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+
+</head>
+
+<body>
+    <!--Preloader starts-->
+    <div class="loader js-preloader">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <!--Preloader ends-->
+
+    <!-- Theme Switcher Start -->
+    <div class="switch-theme-mode" style="display: none">
+        <label id="switch" class="switch">
+            <input type="checkbox" onchange="toggleTheme()" id="slider" />
+            <span class="slider round"></span>
+        </label>
+    </div>
+    <!-- Theme Switcher End -->
+
+    <div class="page-wrapper">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light p-0 sticky-top">
+            <div class="navbar-top" style="padding: 0.3rem 2rem">
+                <a class="navbar-brand" href="index.html">
+                    <img class="logo-light" src="assets/img/logo/national_cyber_security_research_council.png"
+                        alt="logo" />
+                </a>
+                <div class="social-media">
+                    <a target="_blank"
+                        href="https://www.facebook.com/people/Ncsrc-India/pfbid0YpLE5ne42UZHMwZF1dEHFYQeRnRa1WxGJe2eevVuKsbNsMJvtrFU9zoAV7hhodUnl/?mibextid=ZbWKwL"><i
+                            class="fab fa-facebook"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/ncsrc_delhi/?igshid=NzZhOTFlYzFmZQ%3D%3D"><i
+                            class="fab fa-instagram"></i></a>
+                    <a target="_blank" href="https://twitter.com/ncsrc_delhi"><img
+                            src="./assets/img/home/x-twitter.webp" class="img-fluid twitter"
+                            style="width: 2rem; margin-top: -5px; margin-left: -5px" /></a>
+                    <a target="_blank"
+                        href="https://www.linkedin.com/company/national-cyber-security-research-council/"><i
+                            class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="navbar-bottom">
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto p-2" style="display: flex; justify-content: space-between; gap: 20px">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link"> Home </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                About us
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item">
+                                    <a href="organization_profile.html" class="nav-link active">Organization Profile</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="vision_and_mission.html" class="nav-link active">Vision & Mission</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="organization_chart.html" class="nav-link active">Organization Chart</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="verticals.html" class="nav-link active">Verticals</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Membership
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle active" id="typeOfMembersDropdown"
+                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        Type of Members
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="typeOfMembersDropdown" id="dropdown">
+                                        <li class="nav-item">
+                                            <a href="corporate-membership.html" class="nav-link active">Corporate
+                                                Membership</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="institutional-membership.html"
+                                                class="nav-link active">Institutional Membership</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="individual-membership.html" class="nav-link active">Individual
+                                                Membership</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="student-membership.html" class="nav-link active">Student
+                                                Membership</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="how_to_become_a_member.html" class="nav-link active">
+                                        How to become a Member
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="contact_membership_desk.html" class="nav-link active">
+                                        Contact Membership Desk
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Programmes
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="nav-item">
+                                    <a href="./pastevent.html" class="nav-link active">
+                                        Past Events
+                                        <i class="ri-add-line"></i>
+                                    </a>
+                                </li>
+                                <li class="nav-item dropdown" aria-labelledby="navbarDropdown">
+                                    <a href="#" class="nav-link dropdown-toggle active" id="typeOfMembersDropdown"
+                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        Upcoming Events
+                                    </a>
+                                    <ul class="dropdown-menu" id="dropdown">
+                                        <li class="nav-item">
+                                            <a href="https://hackathonx.in/" class="nav-link active">
+                                                HackathonX
+                                            </a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                            <a href="/hackathon/index.html" class="nav-link active">
+                                                Tamil Nadu - Hackathon
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Key Initiatives
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item">
+                                    <a href="ncsrc_adsa/index.html" class="nav-link active">NCSRC-ADSA6.0</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="royal-cyber-force/index.html" class="nav-link active">Royal Cyber Force</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="cyber-freedom.html" class="nav-link active">Cyber Freedom 2025</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="/resource.html" class="nav-link"> Resource Centre </a>
+                        </li>
+
+                        <!--<li class="nav-item">-->
+                        <!--    <a href="/guest.html" class="nav-link">-->
+                        <!--        Guest-->
+                        <!--    </a>-->
+                        <!--</li>-->
+
+                        <li class="nav-item">
+                            <a href="https://hackathonx.in/" class="nav-link">
+                                HackathonX
+                            </a>
+                        </li>
+
+                        <!--<li class="nav-item">-->
+                        <!--    <a href="/speaker.html" class="nav-link">-->
+                        <!--        Speaker-->
+                        <!--    </a>-->
+                        <!--</li>-->
+
+                        <li class="nav-item">
+                            <a href="royal-cyber-force/index.html" class="nav-link">Royal Cyber Force</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Conference
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li class="nav-item">
+                                    <a href="mumbai_event/index.html" class="nav-link active">Conference - Mumbai</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!--<li class="nav-item" id="conference_btn">-->
+                        <!--    <a href="/conference/index.html" class="nav-link">-->
+                        <!--        Conference-->
+                        <!--    </a>-->
+                        <!--</li>-->
+                    </ul>
+                </div>
+                <button class="navbar-toggler custom-toggler" type="button" data-toggle="collapse"
+                    data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation" style="height: 50px">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+
+        <section>
+            <img src="/assets/img/membership.png" alt="membership" class="img-fluid h-100" />
+        </section>
+
+        <section class="membership-section">
+            <div class="container">
+                <div class="row">
+                    <!-- Sidebar -->
+                    <div class="col-md-3 sidebar">
+                        <h5 class="fw-bold mb-4">Types Of Membership</h5>
+                        <ul id="membershipTabs">
+                            <li class="active" data-target="corporate">Corporate Membership</li>
+                            <li data-target="institutional">Institutional Membership</li>
+                            <li data-target="individual">Individual Membership</li>
+                            <li data-target="student">Student Membership</li>
+                        </ul>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div class="col-md-9 p-4">
+                        <!-- Corporate -->
+                        <div class="membership-content tab-content active" id="corporate">
+                            <p>
+                                We welcome Professionals and Business Entrepreneurs from India as corporate members into
+                                our forum. Together we will strive towards conducting seminars, conferences, creating
+                                solutions that will be bridged in joint projects & deliberations between the committee.
+                            </p>
+
+                            <h4>Corporate Membership Benefits</h4>
+                            <ul>
+                                <li>Cyber crime reference handbook all 3 editions will be shared as a digital copy</li>
+                                <li>Opportunity to network with cyber security experts/ professionals/ both state and
+                                    central government/ public & private sectors in events organised by NCSRC</li>
+                                <li>50% concession for corporate members in conference organised by NCSRC</li>
+                                <li>Technical papers/ article can be published in NCSRC books</li>
+                                <li>50% concession for members to purchase NCSRC books</li>
+                                <li>Members can nominate officials from their organisation to NCSRC industry committee.
+                                </li>
+                                <li>NCSRC logo can be carried in your website as a corporate member</li>
+                                <li>Membership certificate will be issued</li>
+                                <li>
+                                    Our technical team will support you in terms of cyber threats in your organisation.
+                                </li>
+                                <li>NCSRC Logo can be carried in your website (or) in any promotional materials as a
+                                    corporate member</li>
+                                <li>
+                                    Membership Certificates will be issued</li>
+                            </ul>
+
+                            <div class="info-card border">
+                                <div class="d-flex justify-content-center align-items-center gap-4">
+                                    <i class="bi bi-briefcase-fill icon"></i>
+                                    <p class="mb-1">
+                                        <strong>Corporate Membership</strong> - Membership processing Fee: INR 50,000 /-
+                                        </br> (Fifty
+                                        Thousand) + 18% GST = 59000 </br> Membership Renewal Fee: INR 30,000 /- (Thirty
+                                        Thousand) + 18% GST
+                                    </p>
+                                </div>
+                                <a href="https://ncsrc.co.in/memberships" target="_blank">
+                                    <button class="register-btn">Register Now</button>
+                                </a>
+                            </div>
+
+                            <div class="pdf-card">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-file-earmark-pdf-fill"></i>
+                                    <a href="/assets/Corporate membership.pdf" download>Corporate Membership.pdf</a>
+                                </div>
+                                <a href="/assets/Corporate membership.pdf" download>
+                                    <i class="bi bi-download"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Institutional -->
+                        <div class="membership-content tab-content" id="institutional">
+                            <p>
+                                Professional Development: will be offering membership benefits that focus on
+                                professional development, such as access to training, coaching, or mentoring programs.
+                                This can help members enhance their skills and advance their careers.
+                            </p>
+                            <p>Community and Networking: Membership in our organization can provide access to a
+                                community of like-minded individuals, allowing members to network, share ideas, and
+                                learn from each other.</p>
+                            <p>Personalization: members may be offered with personalized recommendations or tailored
+                                experiences to their members based on their preferences, purchase history, or other
+                                factors.</p>
+                            <p>Customer Service: Members may receive special service benefits, such as priority support
+                                or dedicated service representatives.</p>
+
+                            <h4>Institutional Membership Benefits</h4>
+                            <p>
+                                By associating with NCSRC and becoming a member of our Council, a lot of entities stand
+                                to benefit.
+                            </p>
+                            <ul>
+                                <li>Cyber Security Digital Books will be shared by email</li>
+                                <li>Opportunity to network with Cyber Security Experts/Professionals/Governments/Public
+                                    & Private Sector’s Security Professionals in the events/summits/conferences
+                                    organized by NCSRC</li>
+                                <li>50% Concession for Institutional Members in the Conferences/Programs/Events
+                                    organized by NCSRC</li>
+                                <li>*Technical Papers/Articles can be published in the NCSRC books/NCSRC e-Magazines.
+                                </li>
+                                <li>40% concession for Members to purchase NCSRC Books.</li>
+                                <li>Representative of Membership Institution can be a Member in the NCSRC Council.</li>
+                                <li>*NCSRC Logo can be carried in your website (or) in any promotional materials as an
+                                    Institutional Member</li>
+                                <li>Membership Certificate will be issued to the Institution</li>
+                            </ul>
+
+                            <div class="info-card">
+                                <div class="d-flex justify-content-center align-items-center gap-4">
+                                    <i class="bi bi-building-fill icon"></i>
+                                    <p class="mb-1">
+                                        <strong>Institutional Member</strong> - Membership processing Fee: INR 50,000 /-
+                                        </br> (Fifty Thousand)
+                                        + 18% GST = 59,000 </br>
+                                        Membership Renewal Fee: INR 30,000 /- (Fifteen Thousand) + 18% GST
+                                    </p>
+                                </div>
+                                <a href="https://ncsrc.co.in/memberships" target="_blank">
+                                    <button class="register-btn">Register Now</button>
+                                </a>
+                            </div>
+
+                            <div class="pdf-card">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-file-earmark-pdf-fill"></i>
+                                    <a href="/assets/Institutional Member_NCSRC_V1.pdf" download>Institutional
+                                        Membership.pdf</a>
+                                </div>
+                                <a href="/assets/Institutional Member_NCSRC_V1.pdf" download>
+                                    <i class="bi bi-download"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Individual -->
+                        <div class="membership-content tab-content" id="individual">
+                            <p>Individuals from private as well as public sectors, including MNCs, Enterprises,
+                                Industrial Bodies, Academic Institutions, MSMEs.</p>
+                            <ol>
+                                <li>Access to exclusive resources: Members will be given access to exclusive online
+                                    resources, tools, or databases that are not available to the general public.</li>
+                                <li>Networking opportunities: Organizations may host events or conferences where members
+                                    can network and connect with other professionals in their field.</li>
+                                <li>Professional development opportunities: Members will have access to training
+                                    programs, certifications, or other educational opportunities to help them further
+                                    their careers.</li>
+                                <li>Publications: Members will receive regular newsletters, magazines, or other
+                                    publications that contain industry news, updates, and information</li>
+                                <li>Leadership opportunities: Members will have the opportunity to serve on committees
+                                    or boards within the organization, allowing them to take on leadership roles and
+                                    make decisions that shape the organization's direction.</li>
+                                <li>Recognition: The Organization will publicly recognize members for their
+                                    contributions or achievements within the industry.</li>
+                            </ol>
+
+                            <h4>Individual Membership Benefits</h4>
+                            <ul>
+                                <li>e-Certificate of Membership will be issued to an Individual Member</li>
+                                <li>Cyber Security Digital Books will be shared through email</li>
+                                <li>20% Concession for Members in the Conferences/Programs/Events organized by NCSRC
+                                </li>
+                                <li>An opportunity to Publish your technical papers/articles in NCSRC books/e-Magazines
+                                </li>
+                                <li>NCSRC Logo can be carried in their Profile as an Individual Member</li>
+                            </ul>
+
+                            <div class="info-card">
+                                <div class="d-flex justify-content-center align-items-center gap-4">
+                                    <i class="bi bi-person-fill icon"></i>
+                                    <p class="mb-1">
+                                        <strong>Individual Membership</strong> Membership processing Fee: INR 3,000 /-
+                                        </br> (Three Thousand) + 18% GST = 3,540 </br>
+                                        Membership Renewal Fee: INR 2,000 /- (Two Thousand) + 18% GST
+                                    </p>
+                                </div>
+                                <a href="https://ncsrc.co.in/memberships" target="_blank">
+                                    <button class="register-btn">Register Now</button>
+                                </a>
+                            </div>
+
+                            <div class="pdf-card">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-file-earmark-pdf-fill"></i>
+                                    <a href="/assets/Individual Membership.pdf" download>Individual Membership.pdf</a>
+                                </div>
+                                <a href="/assets/Individual Membership.pdf" download>
+                                    <i class="bi bi-download"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Student -->
+                        <div class="membership-content tab-content" id="student">
+                            <p>
+                                A student member of NCSRC will have access to plenty of opportunities. They can network
+                                with Indian and global cyber security experts & professionals to assist in framing the
+                                Cyber Security policies. Any individual (above 18+ years) is eligible for our student
+                                Membership.
+                            </p>
+
+                            <h4>Student Membership Benefits</h4>
+                            <ul>
+                                <li>Free DPDPA 2025 Foundation Course (Digital Personal Data Protection Act)</li>
+                                <li>Digital Certificate of Participation</li>
+                                <li>Access to select webinars and online community forums</li>
+                                <li>Opportunity to join student chapters and local meet-ups</li>
+                                <li>NCSRC Student Newsletter Subscription</li>
+                                <li>Access to a NCSRC’s global community of cybersecurity professionals</li>
+                                <li>Access to online resources and publications related to cybersecurity</li>
+                                <li>Discounts on NCSRC events and training programs</li>
+                            </ul>
+
+                            <div class="info-card">
+                                <div class="d-flex justify-content-center align-items-center gap-4">
+                                    <i class="bi bi-mortarboard-fill icon"></i>
+                                    <p class="mb-1">
+                                        <strong>Student Membership</strong> Membership processing Fee: 2,500 /- </br>
+                                        (Two thousand five hundred) + 18% GST= 2,950 </br>
+                                        Membership Renewal Fee: INR 500 /- (Five Hundred) + 18% GST
+                                    </p>
+                                </div>
+                                <a href="https://ncsrc.co.in/memberships" target="_blank">
+                                    <button class="register-btn">Register Now</button>
+                                </a>
+                            </div>
+
+                            <div class="pdf-card">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-file-earmark-pdf-fill"></i>
+                                    <a href="/assets/Student Membership.pdf" download>Student Membership.pdf</a>
+                                </div>
+                                <a href="/assets/Student Membership.pdf" download>
+                                    <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section Start -->
+        <footer class="footer-wrap bg-f pt-100">
+            <div class="m-5">
+                <div class="row pb-75">
+                    <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 pe-xl-5">
+                        <div class="footer-widget">
+                            <a href="index.html" class="footer-logo">
+                                <img src="assets/img/cyberfooter.png" class="" alt="Image" />
+                            </a>
+                            <p class="comp-desc">
+                                National Cyber Security Research Council to safeguard the
+                                Nation from the current threats in the Cyberspace towards
+                                National Security.
+                            </p>
+                            <ul class="social-profile list-style style1">
+                                <li>
+                                    <a target="_blank"
+                                        href="https://www.facebook.com/people/Ncsrc-India/pfbid0YpLE5ne42UZHMwZF1dEHFYQeRnRa1WxGJe2eevVuKsbNsMJvtrFU9zoAV7hhodUnl/?mibextid=ZbWKwL">
+                                        <i class="fab fa-facebook"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://twitter.com/ncsrc_delhi">
+                                        <!--<i class="fab fa-twitter"></i>-->
+                                        <img src="./assets/img/home/x-twitter.webp" class="img-fluid"
+                                            style="width: 20px" />
+                                    </a>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        href="https://www.instagram.com/ncsrc_delhi/?igshid=NzZhOTFlYzFmZQ%3D%3D">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        href="https://www.linkedin.com/company/national-cyber-security-research-council/">
+                                        <i class="fab fa-linkedin"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-2 col-md-6 col-sm-6">
+                        <div class="footer-widget">
+                            <h3 class="footer-widget-title">Our Location</h3>
+                            <p class="comp-desc">
+                                C585, Defence Colony<br />
+                                New Delhi - 110024.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 ps-xl-4 ps-lg-5">
+                        <div class="footer-widget">
+                            <h3 class="footer-widget-title">Email Us</h3>
+                            <p class="comp-desc">support@ncsrc.in</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="copyright-text">
+                    <span>National Cyber Security Research Council</span>
+                    <span id="currentYear"></span>
+                    All Rights Reserved.
+                </p>
+            </div>
+        </footer>
+        <!-- Footer Section End -->
+    </div>
+    <!-- Page Wrapper End -->
+
+    <!-- Back-to-top button Start -->
+    <a href="#" id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+    <!-- Back-to-top button End -->
+
+    <script src="assets/js/script.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <!-- Include Bootstrap's JavaScript -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <script>
+        // Tab switching logic
+        const tabs = document.querySelectorAll("#membershipTabs li");
+        const contents = document.querySelectorAll(".tab-content");
+
+        tabs.forEach((tab) => {
+            tab.addEventListener("click", () => {
+                tabs.forEach((t) => t.classList.remove("active"));
+                tab.classList.add("active");
+
+                const target = tab.getAttribute("data-target");
+                contents.forEach((c) => {
+                    c.classList.remove("active");
+                    if (c.id === target) c.classList.add("active");
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
